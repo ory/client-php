@@ -1,13 +1,11 @@
-# # RFC6749ErrorJson
+# # FrontdeskAuditEvent
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**error** | **string** |  | [optional]
-**errorDebug** | **string** |  | [optional]
-**errorDescription** | **string** |  | [optional]
-**errorHint** | **string** |  | [optional]
-**statusCode** | **int** |  | [optional]
+**attributes** | **array<string,string>** |  |
+**name** | **string** |  |
+**timestamp** | **\DateTime** |  |
 
 [[Back to Model list]](../../README.md#models) [[Back to API list]](../../README.md#endpoints) [[Back to README]](../../README.md)
